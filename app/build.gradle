@@ -122,4 +122,7 @@ static def versionNameDate() {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation project(':yuyansdk')
+    // WorkManager 的按需初始化要由 Application 实现 Configuration.Provider，
+    // 而 yuyansdk 是用 implementation 依赖的（不传递），所以这里显式声明同版本。
+    implementation "androidx.work:work-runtime-ktx:2.10.0"
 }
