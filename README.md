@@ -6,6 +6,7 @@
 ### 方案与引擎
 + 兼容第三方拼音方案（万象拼音 Pro、雾凇等）：选键盘时可直接选已启用的方案
 + **Rime 工作目录二选一**（设置 → 其他）：私有目录（`Android/data/…/files/rime`，方案从 `/sdcard/yuyan` 导入）或 **SD 卡直连**（`/sdcard/yuyan`，同文模式：放进去即生效、删掉即消失，不再导入）
++ **方案更新器**（设置 → 其他）：万象（标准版 + 10 种 PRO 辅助码）、雾凇、白霜、薄荷、极点五笔86、智能 ABC·改 一键检查/更新方案与词库；支持 CNB 国内镜像与自定义加速域名，用户自定义配置不会被覆盖
 + 内置资源与用户数据分目录存放（`files/shared` 放内置方案/词典，用户数据在 user 目录），切换工作目录不会缺方案
 + 九键支持数字型第三方方案；乱序 17 可绑万象 `/lxsq`
 + 内置方案模糊音配置，支持简拼、全拼
@@ -150,6 +151,7 @@ keyPassword=testPassword
 - [小企鹅输入法](https://github.com/fcitx5-android/fcitx5-android)
 - [雾凇拼音](https://github.com/iDvel/rime-ice)
 - [白霜拼音](https://github.com/gaboolic/rime-frost)
+- [snout](https://github.com/ca-x/snout) —— Rime 方案更新工具，方案更新器移植自它
 
 ## 联系作者：
 访问我的资源: <a href="https://github.com/gurecn">https://github.com/gurecn</a>  
